@@ -1,0 +1,12 @@
+/home/zani/dev/ahv_data_center_ui/build/linux/x64/debug/bundle/ahv_data_center_ui
+/home/zani/dev/ahv_data_center_ui/build/linux/x64/debug/bundle/data/icudtl.dat
+/home/zani/dev/ahv_data_center_ui/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/home/zani/dev/ahv_data_center_ui/build/linux/x64/debug/bundle/data/flutter_assets/NativeAssetsManifest.json
+/home/zani/dev/ahv_data_center_ui/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
+/home/zani/dev/ahv_data_center_ui/build/linux/x64/debug/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/home/zani/dev/ahv_data_center_ui/build/linux/x64/debug/bundle/data/flutter_assets/shaders/stretch_effect.frag
+/home/zani/dev/ahv_data_center_ui/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/home/zani/dev/ahv_data_center_ui/build/linux/x64/debug/bundle/data/flutter_assets/kernel_blob.bin
+/home/zani/dev/ahv_data_center_ui/build/linux/x64/debug/bundle/data/flutter_assets/FontManifest.json
+/home/zani/dev/ahv_data_center_ui/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin
+/home/zani/dev/ahv_data_center_ui/build/linux/x64/debug/bundle/data/flutter_assets/version.json
